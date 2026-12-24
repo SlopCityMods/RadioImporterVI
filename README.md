@@ -1,6 +1,10 @@
-# Radio Importer
+# Radio Importer VI
 
-Puts radio stations from GTA games you own on GTA VI's radio wheel. It contains no music: everything is read from the games on your own PC, and those games are never changed. The stations it makes are for you; don't share them.
+This puts radio stations from GTA games you own on GTA VI's radio wheel. It contains no music: everything is read from the games on your own PC.
+
+<img width="2559" height="1378" alt="Screenshot 2026-12-24 113117" src="https://github.com/user-attachments/assets/d7d88918-998c-4e7c-9e1b-0b120ff45356" />
+
+- Claude was used to make this program.
 
 ## Use
 
@@ -8,6 +12,8 @@ Puts radio stations from GTA games you own on GTA VI's radio wheel. It contains 
 2. If it says VISE is missing, press **Install VISE**. It downloads the newest version from [VISE's own page](https://github.com/letilav0/VISE), checks it, and runs VISE's installer.
 3. Tick stations and press **Add**.
 4. Start the game. The stations are at the end of the radio wheel, up to a minute after your save has loaded.
+
+<img width="1022" height="749" alt="explorer_lZyZBuhkcJ" src="https://github.com/user-attachments/assets/73cbac52-be47-41c1-b9dd-4ed126a663e6" />
 
 ### What it puts in your port's folder
 
@@ -18,6 +24,8 @@ Puts radio stations from GTA games you own on GTA VI's radio wheel. It contains 
 Any Windows port that runs GTA VI build 1.0.2.1 with VISE: VODKA, VODKA-RDNA, LARP, Larp More Better, VIctory, ReVictory, Darner and others. The radio has been played on VODKA and VODKA-RDNA. On LARP, Larp More Better and VIctory only the installing was tried.
 
 ## What it can read
+
+<img width="2558" height="1373" alt="Screenshot 2026-12-24 113008" src="https://github.com/user-attachments/assets/40869fd6-38f9-428f-9fd1-1fe955451533" />
 
 | Game | Stations | Song titles on the wheel | Logos |
 |---|---|---|---|
