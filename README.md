@@ -1,8 +1,6 @@
-# Radio Importer VI
+<img width="1376" height="691" alt="Untitled-1" src="https://github.com/user-attachments/assets/28b8a22d-b290-4959-ac1f-dd7a86772bec" />
 
 This puts radio stations from GTA games you own on GTA VI's radio wheel. It contains no music: everything is read from the games on your own PC.
-
-<img width="2559" height="1378" alt="Screenshot 2026-12-24 113117" src="https://github.com/user-attachments/assets/d7d88918-998c-4e7c-9e1b-0b120ff45356" />
 
 - Claude was used to make this program.
 
