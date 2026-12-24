@@ -1,0 +1,22 @@
+Building Radio Importer from source (Windows 64-bit)
+
+You need Rust (https://rustup.rs) and the Visual Studio C++ Build Tools.
+
+    cargo build --release
+
+The program ends up in target\release\RadioImporter.exe.
+
+It carries two files inside itself, both included here already built:
+
+  engine\RadioImporter.asi   the game plugin, from engine\radioimporter.cpp
+  helper\gtav.exe            the GTA V reader, from helper\gtav.cs
+
+Only if you change one of those sources, rebuild it before running cargo:
+
+  engine\build.cmd                      check the Visual Studio path inside it first
+  helper\build.cmd "CodeWalker folder"  needs a copy of CodeWalker
+
+If you share an exe you built, note that Rust can leave your Windows user name
+in it. To avoid that, set this before cargo build, in PowerShell:
+
+    $env:RUSTFLAGS = "--remap-path-prefix=$env:USERPROFILE=home"

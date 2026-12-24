@@ -1,11 +1,6 @@
-# Radio Importer VI
+# Radio Importer
 
-This puts radio stations from GTA games you own on GTA VI's radio wheel. It contains no music: everything is read from the games on your own PC. The stations it makes are for you; don't share them.
-
-<img width="2559" height="1378" alt="Screenshot 2026-12-24 113117" src="https://github.com/user-attachments/assets/cc72ce5d-9dc0-4644-85b4-4468f6ef2ba4" />
-
-- This project was made with Claude.
-
+Puts radio stations from GTA games you own on GTA VI's radio wheel. It contains no music: everything is read from the games on your own PC, and those games are never changed. The stations it makes are for you; don't share them.
 
 ## Use
 
@@ -24,8 +19,6 @@ Any Windows port that runs GTA VI build 1.0.2.1 with VISE: VODKA, VODKA-RDNA, LA
 
 ## What it can read
 
-<img width="2558" height="1373" alt="Screenshot 2026-12-24 113008" src="https://github.com/user-attachments/assets/6eee9872-bc9a-4d1d-bffe-2ec958284f61" />
-
 | Game | Stations | Song titles on the wheel | Logos |
 |---|---|---|---|
 | GTA III | 9 | station name only | the game's own, except K-JAH and Game Radio |
@@ -39,14 +32,13 @@ GTA V's files are locked. This program does not unlock them: it lets **CodeWalke
 
 The wheel shows which game a station is from: `K-DST (GTA San Andreas)`. A folder of songs named after a GTA V station, such as `West Coast Classics`, gets `(GTA V)`.
 
-## The PC originals are meant. The remastered "Definitive Edition" games can't be read.
+The PC originals are meant. The remastered "Definitive Edition" games can't be read.
 
 ## Good to know
 
 - Made for GTA VI build 1.0.2.1. On any other build the plugin does nothing.
 - About 150 MB per hour of radio. 100 stations at most.
 - It works next to Custom Radio.
-
 - The game's radio wheel can only show about 30 stations properly. With more than that, it shows the 30 around the station you are on. To get to the others, scroll on, let go and open the wheel again. (`wheel_max` in `radio-importer\radio-importer.ini` changes the 30.)
 - The stations follow the game's radio and master volume, and Custom Radio's volume for game stations if you have it. To make only the imported ones louder or quieter, change `volume` in `radio-importer\radio-importer.ini`.
 - While an imported station plays, the game's own radio is silent everywhere, also in other cars. It is back as soon as you change the station or turn the radio off.
